@@ -8,15 +8,15 @@ import Footer from './components/Footer'
 function App() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+      {/* Google AdSense Script */}
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2768514328244833"
+        crossOrigin="anonymous"></script>
+      
       <Header />
       <Hero />
       <Boxers />
       <Animes />
       <Footer />
-      
-      {/* Google AdSense Script */}
-      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2768514328244833"
-        crossOrigin="anonymous"></script>
     </div>
   )
 }
